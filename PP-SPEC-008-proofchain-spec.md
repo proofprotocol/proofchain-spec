@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-008  
 **Version:** 0.1 - Draft  
 **Status:** Draft  
-**License:** Greater Good Commercial License 1.0 (GGL-C-1.0); text CC BY 4.0 under Part S. See LICENSE.md.
+**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 **Maintained by:** Proof Economy™ Standards Alliance (PESA)  
 **Repository:** https://github.com/proofprotocol/proofchain-spec  
 **Published:** 2026-07-13  
@@ -190,4 +190,4 @@ Castle Rock, Colorado
 
 ---
 
-*CC BY 4.0 - Attribution to Craig Ellrod / Nebulonium, Inc. required.*
+*Apache License 2.0 - Attribution to Craig Ellrod / Nebulonium, Inc. required.*
