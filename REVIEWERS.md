@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: PP-SPEC-008 · ProofChain™ Anchoring Specification
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
