@@ -184,10 +184,10 @@ A ProofBundle™ is conformant with ProofChain™ anchoring if:
 
 ## 9. Authors
 
-Craig Ellrod  
+Craig Thomas Ellrod  
 Castle Rock, Colorado  
 2026-07-13
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod required.*
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
