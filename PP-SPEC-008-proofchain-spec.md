@@ -6,7 +6,7 @@
 **Version:** 0.1 - Draft  
 **Status:** Draft  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
-**Maintained by:** Proof Economy™ Standards Alliance (PESA)  
+**Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol/proofchain-spec  
 **Published:** 2026-07-13  
 
