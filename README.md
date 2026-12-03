@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-008  
 **Version:** 0.1 - Draft  
 **Status:** Draft  
-**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). See LICENSE.md.
 **Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol/proofchain-spec  
 **Published:** 2026-07-13  
@@ -208,4 +208,4 @@ Castle Rock, Colorado
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
+*CC BY 4.0 - Attribution to Craig Thomas Ellrod required.*
